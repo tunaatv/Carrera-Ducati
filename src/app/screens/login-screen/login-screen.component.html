@@ -1,0 +1,33 @@
+<main class="login-page">
+  <div class="card">
+    <header class="brand">
+      <span class="brand-left">CARRERA</span>
+      <span class="brand-divider">|</span>
+      <span class="brand-right">DUCATI</span>
+    </header>
+
+    <form class="login-form" (submit)="$event.preventDefault()">
+      <h2 class="title">INICIO DE SESIÓN</h2>
+
+      <label class="field">
+        <input type="email" class="input" placeholder="Correo electrónico" required>
+      </label>
+
+      <label class="field password-field">
+        <input type="password" class="input" placeholder="Contraseña" required>
+      </label>
+
+      <div class="recover">
+        <button type="button" class="link">Recupera tu contraseña</button>
+      </div>
+
+      <button type="submit" class="primary">INGRESAR</button>
+
+      <hr class="separator">
+
+      <div class="signup">
+        ¿Aún no tienes una cuenta? <a class="signup-link" routerLink="/registro">Regístrate</a>
+      </div>
+    </form>
+  </div>
+</main>

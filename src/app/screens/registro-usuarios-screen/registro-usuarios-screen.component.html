@@ -1,0 +1,59 @@
+<main class="login-page">
+  <div class="card">
+    <header class="brand">
+      <span class="brand-left">CARRERA</span>
+      <span class="brand-divider">|</span>
+      <span class="brand-right">DUCATI</span>
+    </header>
+
+    <form class="login-form" (submit)="$event.preventDefault()">
+      <h2 class="title">REGÍSTRATE</h2>
+
+      <label class="field">
+        <input type="text" class="input" placeholder="Nombre" required>
+      </label>
+
+      <label class="field">
+        <input type="text" class="input" placeholder="Apellidos" required>
+      </label>
+
+      <label class="field">
+        <input type="email" class="input" placeholder="Correo electrónico" required>
+      </label>
+
+      <label class="field password-field">
+        <input type="password" class="input" placeholder="Contraseña" required>
+      </label>
+
+      <label class="field">
+        <input type="number" class="input" placeholder="Teléfono" required>
+      </label>
+
+      <label class="field">
+        <input type="text" class="input" placeholder="Ciudad" required>
+      </label>
+
+      <select name="" id="" class="field">
+        <option value="">Edad</option>
+        <option value="">18</option>
+        <option value="">19</option>
+        <option value="">20</option>
+        <option value="">21</option>
+        <option value="">+</option>
+      </select>
+
+      <label class="check-row">
+        <input type="checkbox" name="acepto" required>
+        <span>Acepto los <a class="cond-terms" href="#">términos y condiciones</a></span>
+      </label>
+
+      <button type="submit" class="primary">REGISTRARME</button>
+
+      <hr class="separator">
+
+      <div class="signup">
+        ¿Ya tienes una cuenta? <a class="signup-link" routerLink="/">Inicia Sesión</a>
+      </div>
+    </form>
+  </div>
+</main>
